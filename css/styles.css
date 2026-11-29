@@ -1,12 +1,11 @@
 :root {
-  /* Variables globales: ajusta estos valores cuando el grupo defina la paleta final */
-  --color-primario: #2c2421;
-  --color-acento: #b45309;
-  --color-acento-claro: #e7b178;
+  --color-primario: #ffb6e3;
+  --color-acento: #111111;
+  --color-acento-claro: #ffe4f4;
   --color-fondo: #faf8f5;
   --color-superficie: #ffffff;
-  --color-texto: #222222;
-  --color-texto-suave: #57534e;
+  --color-texto: #111111;
+  --color-texto-suave: #4a4a4a;
   --color-borde: #e5dfd9;
 }
 
@@ -32,7 +31,7 @@ img {
 /* Header y Navegación */
 header {
   background-color: var(--color-primario);
-  color: var(--color-superficie);
+  color: var(--color-texto);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -66,7 +65,7 @@ header .brand-section .hmb-button {
 }
 
 header .brand-section .hmb-button div {
-  background-color: var(--color-superficie);
+  background-color: var(--color-texto);
   border-radius: 2px;
   height: 4px;
   width: 100%;
@@ -77,6 +76,7 @@ header .brand-section img {
   height: 56px;
   border-radius: 50%;
   object-fit: cover;
+  border: 2px solid var(--color-acento);
 }
 
 header .brand-section h1 {
@@ -111,14 +111,17 @@ header nav ul li {
 header nav ul li a {
   display: inline-block;
   width: 100%;
-  color: var(--color-superficie);
+  color: var(--color-texto);
+  font-weight: 500;
   text-decoration: none;
-  padding: 0.75rem 1rem;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 0.65rem 0.9rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
 }
 
-header nav ul li a:hover {
+header nav ul li a:hover,
+header nav ul li a[aria-current="page"] {
   background-color: var(--color-acento);
+  color: var(--color-superficie);
 }
 
 @media (min-width: 768px) {
@@ -138,6 +141,7 @@ header nav ul li a:hover {
     width: initial;
     flex-direction: row;
     flex-wrap: wrap;
+    gap: 0.35rem;
   }
 
   header nav ul li {
@@ -159,9 +163,9 @@ header nav ul li a:hover {
 
 .page-banner {
   background-color: var(--color-primario);
-  color: var(--color-superficie);
+  color: var(--color-texto);
   padding: 2rem 1rem;
-  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
 }
 
 .page-banner .container {
@@ -174,11 +178,10 @@ header nav ul li a:hover {
 
 .page-banner p {
   margin: 0;
-  opacity: 0.9;
+  color: var(--color-texto-suave);
   max-width: 720px;
 }
 
-/* Tarjetas flexibles para Catálogo y Categorías */
 .flex-cards {
   display: flex;
   flex-wrap: wrap;
@@ -229,7 +232,8 @@ header nav ul li a:hover {
   font-size: 0.78rem;
   font-weight: 700;
   text-transform: uppercase;
-  color: var(--color-acento);
+  letter-spacing: 0.05em;
+  color: var(--color-texto);
 }
 
 .card-body h3 {
@@ -248,7 +252,7 @@ header nav ul li a:hover {
   padding-top: 0.5rem;
   font-size: 1.1rem;
   font-weight: 700;
-  color: var(--color-primario);
+  color: var(--color-texto);
 }
 
 .card-footer {
@@ -262,13 +266,16 @@ header nav ul li a:hover {
   text-decoration: none;
   background-color: var(--color-acento);
   color: var(--color-superficie);
-  padding: 0.65rem 1rem;
+  padding: 0.7rem 1.15rem;
   border-radius: 6px;
   font-weight: 600;
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 .btn:hover {
-  background-color: var(--color-primario);
+  background-color: var(--color-superficie);
+  color: var(--color-texto);
+  outline: 2px solid var(--color-acento);
 }
 
 /* Fichas de Detalle de Producto */
@@ -326,10 +333,9 @@ header nav ul li a:hover {
   font-size: 0.95rem;
 }
 
-/* Footer */
 footer {
   background-color: var(--color-primario);
-  color: var(--color-superficie);
+  color: var(--color-texto);
   padding: 1.5rem 2rem;
   margin-top: 3rem;
   display: flex;
@@ -349,6 +355,70 @@ footer ul {
 }
 
 footer a {
-  color: var(--color-acento-claro);
+  color: var(--color-texto);
+  font-weight: 600;
   text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* --- Modificaciones para index y nosotros --- */
+header .brand-section .hmb-button {
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+
+.hero-panel {
+  background-color: var(--color-primario);
+  color: var(--color-texto);
+  padding: 3.5rem 1rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.hero-panel .container {
+  margin-block: 0;
+}
+
+.hero-panel h2 {
+  margin: 0.35rem 0 0.75rem;
+  font-size: 2rem;
+  line-height: 1.2;
+}
+
+.hero-panel p {
+  margin: 0 0 1.25rem;
+  max-width: 720px;
+  color: var(--color-texto-suave);
+}
+
+.hero-panel .btn {
+  width: auto;
+}
+
+.store-description,
+.about-section {
+  background-color: var(--color-superficie);
+  border: 1px solid var(--color-borde);
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.store-description h2,
+.about-section h2 {
+  margin: 0 0 0.75rem;
+  color: var(--color-texto);
+}
+
+.store-description p,
+.about-section p {
+  margin: 0 0 0.85rem;
+  color: var(--color-texto-suave);
+}
+
+.store-description p:last-child,
+.about-section p:last-child {
+  margin-bottom: 0;
 }
