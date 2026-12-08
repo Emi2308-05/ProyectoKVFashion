@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contacto de KVFashion: WhatsApp, Instagram, Facebook y formulario para consultar tallas, precios, disponibilidad y pedidos.">
+  <title>KVFashion | Contacto</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      margin-top: 1rem;
+    }
+
+    .contact-form label {
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .contact-form input,
+    .contact-form select,
+    .contact-form textarea {
+      width: 100%;
+      padding: 0.7rem 0.9rem;
+      font-size: 1rem;
+      font-family: inherit;
+      color: var(--color-texto);
+      background-color: var(--color-superficie);
+      border: 1px solid var(--color-borde);
+      border-radius: 6px;
+    }
+
+    .contact-form textarea {
+      height: 130px;
+    }
+
+    .contact-form input:focus,
+    .contact-form select:focus,
+    .contact-form textarea:focus {
+      outline: 2px solid var(--color-primario);
+    }
+
+    .contact-form .form-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 0.5rem;
+    }
+
+    .contact-form button {
+      width: auto;
+      border: none;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 1rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="brand-section">
+      <button type="button" class="hmb-button" id="menu-toggle" aria-label="Abrir menú de navegación" aria-expanded="false">
+        <div></div>
+        <div></div>
+        <div></div>
+      </button>
+      <img src="img/logo-kvfashion.jpg" alt="Logotipo de KVFashion">
+      <h1>KVFashion</h1>
+    </div>
+
+    <nav id="main-nav" class="hidden" aria-label="Navegación principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="nuestrahistoria.html">Nosotros</a></li>
+        <li><a href="catalogo.html">Catálogo</a></li>
+        <li><a href="detalle-producto.html">Detalle</a></li>
+        <li><a href="categorias.html">Categorías</a></li>
+        <li><a href="guias.html">Guías de Compra</a></li>
+        <li><a href="envios.html">Envíos</a></li>
+        <li><a href="politicas.html">Cambios y Garantías</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-banner" aria-labelledby="contacto-banner-title">
+    <div class="container">
+      <span class="card-tag">Sección 05</span>
+      <h2 id="contacto-banner-title">Contacto</h2>
+      <p>
+        Escríbenos para consultar tallas, precios, disponibilidad, envíos o cualquier duda sobre tu pedido.
+      </p>
+    </div>
+  </section>
+
+  <main class="container">
+
+    <section class="about-section" aria-labelledby="contacto-intro-title">
+      <h2 id="contacto-intro-title">Atención personalizada, paso a paso</h2>
+      <p>
+        En KVFashion atendemos cada consulta de forma personal. Antes de apartar una prenda, mándanos un mensaje para confirmar talla, color y disponibilidad. Si prefieres revisar primero las dudas más comunes, visita nuestras <a href="faq.html">Preguntas Frecuentes</a>.
+      </p>
+    </section>
+
+    <nav aria-label="Contenido de esta sección">
+      <ul>
+        <li><a href="#canales">5.1 Canales de atención</a></li>
+        <li><a href="#respuesta">5.2 Tiempos de respuesta</a></li>
+        <li><a href="#formulario">5.3 Envíanos un mensaje</a></li>
+      </ul>
+    </nav>
+
+    <section class="about-section" id="canales" aria-labelledby="canales-title">
+      <h2 id="canales-title">5.1 Canales de atención</h2>
+      <ul class="specs-list">
+        <li>
+          <strong>WhatsApp:</strong>
+          <a href="https://wa.me/50488107928" target="_blank" rel="noopener">+504 8810-7928</a>
+        </li>
+        <li>
+          <strong>Instagram:</strong>
+          <a href="https://www.instagram.com/kvfashionhn?lqvp=dTBpbGU4OHJhcmhx" target="_blank" rel="noopener">kvfashionhn</a>
+        </li>
+        <li>
+          <strong>Facebook:</strong>
+          <a href="https://www.facebook.com/share/1BbcYc24VP/" target="_blank" rel="noopener">KVGH</a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="about-section" id="respuesta" aria-labelledby="respuesta-title">
+      <h2 id="respuesta-title">5.2 Tiempos de respuesta</h2>
+      <p>
+        Todo el negocio lo atiende personalmente la propietaria, quien también cumple con otras responsabilidades laborales. Por eso, responder mensajes o confirmar existencias puede tomar un poco más de tiempo o pasar al día siguiente, pero siempre te respondemos y te damos seguimiento.
+      </p>
+    </section>
+
+    <section class="about-section" id="formulario" aria-labelledby="formulario-title">
+      <h2 id="formulario-title">5.3 Envíanos un mensaje</h2>
+      <p>
+        Completa el formulario con tu consulta y te contactaremos lo antes posible.
+      </p>
+      <form class="contact-form" action="contacto.html" method="GET">
+        <label for="txtNombre">Nombre completo:</label>
+        <input type="text" name="txtNombre" id="txtNombre" placeholder="Tu nombre completo">
+
+        <label for="txtEmail">Correo electrónico:</label>
+        <input type="email" name="txtEmail" id="txtEmail" placeholder="tucorreo@correo.com">
+
+        <label for="cmbAsunto">Asunto:</label>
+        <select name="cmbAsunto" id="cmbAsunto">
+          <option value="disponibilidad">Disponibilidad de talla o color</option>
+          <option value="pedido">Hacer un pedido</option>
+          <option value="envio">Envío fuera de la ciudad</option>
+          <option value="credito">Compra a crédito</option>
+          <option value="otro">Otro</option>
+        </select>
+
+        <label for="txtMensaje">Mensaje:</label>
+        <textarea name="txtMensaje" id="txtMensaje" placeholder="Escribe aquí tu consulta"></textarea>
+
+        <div class="form-actions">
+          <button type="submit" name="btnEnviar" class="btn">Enviar</button>
+          <button type="reset" name="btnBorrar" class="btn">Limpiar</button>
+        </div>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 KVFashion. Sitio informativo de tienda en línea.</p>
+    <ul>
+      <li><a href="guias.html">Guías de Compra</a></li>
+      <li><a href="envios.html">Envíos</a></li>
+      <li><a href="politicas.html">Cambios y Garantías</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+    </ul>
+  </footer>
+
+</body>
+</html>
