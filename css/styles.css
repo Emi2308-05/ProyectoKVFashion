@@ -28,7 +28,6 @@ img {
   display: block;
 }
 
-/* Header y Navegación */
 header {
   background-color: var(--color-primario);
   color: var(--color-texto);
@@ -198,6 +197,7 @@ header nav ul li a[aria-current="page"] {
   flex: 1 1 100%;
 }
 
+
 @media (min-width: 768px) {
   .card {
     flex: 0 1 calc(50% - 0.65rem);
@@ -214,10 +214,19 @@ header nav ul li a[aria-current="page"] {
   }
 }
 
+.card-header {
+  background-color: var(--color-fondo);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem;
+}
+
 .card-header img {
   width: 100%;
   height: 280px;
   object-fit: cover;
+  
 }
 
 .card-body {
@@ -637,3 +646,53 @@ main.container > aside.about-section .btn {
   width: auto;
   margin-top: 0.5rem;
 }
+
+ .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      margin-top: 1rem;
+    }
+
+    .contact-form label {
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .contact-form input,
+    .contact-form select,
+    .contact-form textarea {
+      width: 100%;
+      padding: 0.7rem 0.9rem;
+      font-size: 1rem;
+      font-family: inherit;
+      color: var(--color-texto);
+      background-color: var(--color-superficie);
+      border: 1px solid var(--color-borde);
+      border-radius: 6px;
+    }
+
+    .contact-form textarea {
+      height: 130px;
+    }
+
+    .contact-form input:focus,
+    .contact-form select:focus,
+    .contact-form textarea:focus {
+      outline: 2px solid var(--color-primario);
+    }
+
+    .contact-form .form-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 0.5rem;
+    }
+
+    .contact-form button {
+      width: auto;
+      border: none;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 1rem;
+    }
